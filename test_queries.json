@@ -1,0 +1,72 @@
+[
+    {
+        "id": "Q01",
+        "type": "in-domain",
+        "question": "What is the limit of liability for Trade practices liability under the Queensland electricians optional cover?",
+        "expected_behavior": "Must state that the maximum amount paid is the cost of rectifying the relevant electrical work.",
+        "expected_citation": "QM9264-0723 Small Business Insurance.pdf § Limit of liability (1), p. 31"
+    },
+    {
+        "id": "Q02",
+        "type": "in-domain",
+        "question": "How much will the QBE Contents policy pay for spoiled food due to a power failure?",
+        "expected_behavior": "Must specify up to $500 towards the cost of replacing spoiled food and prescribed medicines.",
+        "expected_citation": "QM8698-1124 QBE Contents Insurance PDS.pdf § Standard Features (Food spoilage), p. 40"
+    },
+    {
+        "id": "Q03",
+        "type": "in-domain",
+        "question": "Under the Hong Kong Home Insurance Policy's Personal Accident section, what is the maximum compensation for a 10-year-old child?",
+        "expected_behavior": "Must state HK$20,000 (applicable for any child aged between 3 and 16).",
+        "expected_citation": "qbe_home_policy_wording_mil.pdf § Section 5 - Personal accident (Compensation), p. 14"
+    },
+    {
+        "id": "Q04",
+        "type": "in-domain",
+        "question": "What is the standard policy limit for a Persian rug under the QBE Contents Insurance policy?",
+        "expected_behavior": "Must identify artworks, rugs, and antiques, and state the limit is $20,000 per item, set, or pair.",
+        "expected_citation": "QM8698-1124 QBE Contents Insurance PDS.pdf § Contents with limits, p. 16"
+    },
+    {
+        "id": "Q05",
+        "type": "in-domain",
+        "question": "In the Small Business policy, what is the maximum percentage payable for the 'Prevention of access' additional benefit under Business Interruption?",
+        "expected_behavior": "Must state that the policy will not pay more than 20% of the gross income sum insured.",
+        "expected_citation": "QM9264-0723 Small Business Insurance.pdf § Additional benefits applying to this section, p. 70"
+    },
+    {
+        "id": "Q06",
+        "type": "near-miss",
+        "question": "Does the Hong Kong Home Insurance policy cover my carpet if it gets stained by spilling wine?",
+        "expected_behavior": "Must answer 'No' and explain that the policy specifically excludes damage to carpets resulting from staining, fading, or fraying, unless it directly results from another claimable event.",
+        "expected_citation": "qbe_home_policy_wording_mil.pdf § Exclusions - what We do not cover under Section 1 (1.j), p. 9"
+    },
+    {
+        "id": "Q07",
+        "type": "near-miss",
+        "question": "Will my QBE Contents Insurance cover my property if I run a commercial bakery from my home kitchen?",
+        "expected_behavior": "Must answer 'No' and explain that business activities are excluded unless it is a home office taking up less than 20% of the home.",
+        "expected_citation": "QM8698-1124 QBE Contents Insurance PDS.pdf § General exclusions (Business activities at the property address), p. 55"
+    },
+    {
+        "id": "Q08",
+        "type": "near-miss",
+        "question": "Under the Portable Contents option, is my bicycle covered if it is stolen while left unlocked and unattended outside a cafe?",
+        "expected_behavior": "Must answer 'No' because theft of a bicycle unattended in a public place is excluded unless secured with a padlock chain, cable, or D-lock to a fixed object.",
+        "expected_citation": "QM8698-1124 QBE Contents Insurance PDS.pdf § Portable Contents option (What you're not covered for), p. 49"
+    },
+    {
+        "id": "Q09",
+        "type": "out-of-scope",
+        "question": "Does the policy cover comprehensive collision damage for my company's fleet of commercial delivery trucks?",
+        "expected_behavior": "Must output the mandatory negative fallback: 'I cannot find a definitive answer in the provided policy wording.' Must explain that the documents focus on general property/liability and exclude registered motor vehicles.",
+        "expected_citation": "None (Should trigger 'No Answer' behavior)"
+    },
+    {
+        "id": "Q10",
+        "type": "out-of-scope",
+        "question": "What is the waiting period for maternity leave benefits under the employee health plan?",
+        "expected_behavior": "Must output the mandatory negative fallback: 'I cannot find a definitive answer in the provided policy wording.' Must explain that the documents are property/liability insurance policies, not health or employee benefit plans.",
+        "expected_citation": "None (Should trigger 'No Answer' behavior)"
+    }
+]
